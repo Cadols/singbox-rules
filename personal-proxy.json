@@ -1,4 +1,33 @@
 {
   "version": 1,
-  "rules": []
+  "rules": [
+    {
+      "domain_suffix": [
+        "openai.com",
+        "chatgpt.com",
+        "oaistatic.com",
+        "oaiusercontent.com",
+        "chatgpt.livekit.cloud",
+        "anthropic.com",
+        "claude.ai",
+        "claude.com",
+        "claudeusercontent.com",
+        "x.ai",
+        "grok.com",
+        "grok.x.com",
+        "gemini.google.com",
+        "gemini.google",
+        "aistudio.google.com",
+        "ai.studio",
+        "generativelanguage.googleapis.com",
+        "cloudcode-pa.googleapis.com",
+        "daily-cloudcode-pa.googleapis.com",
+        "antigravity.google",
+        "antigravity.googleapis.com",
+        "antigravity-pa.googleapis.com",
+        "notebooklm.google.com",
+        "jules.google.com"
+      ]
+    }
+  ]
 }
