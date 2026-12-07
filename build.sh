@@ -12,7 +12,7 @@ with open("inputs/upstreams.json") as f:
     d = json.load(f)
 for group in ("proxy", "direct"):
     for url in d[group]:
-        name = url.rsplit("/", 1)[-1]
+        name = f"{group}-{url.rsplit('/', 1)[-1]}"
         print(f"{group}\t{name}\t{url}")
 PY
 
