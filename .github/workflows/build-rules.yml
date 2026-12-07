@@ -11,7 +11,14 @@ jobs:
     env:
       GIT_DEFAULT_HASH: sha256
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Verify checkout
+        run: |
+          echo "HEAD=$(git rev-parse HEAD)"
+          echo "want=${{ github.sha }}"
+          grep -n 'name =' build.sh
       - name: Install sing-box
         run: curl -fsSL https://sing-box.app/install.sh | sudo sh -s -- --version 1.14.7
       - name: Build
