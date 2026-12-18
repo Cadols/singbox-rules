@@ -1,5 +1,11 @@
 name: Build merged rules
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'inputs/**'
+      - 'personal-*.json'
+      - 'build.sh'
   schedule:
     - cron: '0 2 * * *'
   workflow_dispatch:
@@ -18,7 +24,6 @@ jobs:
         run: |
           echo "HEAD=$(git rev-parse HEAD)"
           echo "want=${{ github.sha }}"
-          grep -n 'name =' build.sh
       - name: Install sing-box
         run: curl -fsSL https://sing-box.app/install.sh | sudo sh -s -- --version 1.14.7
       - name: Build
